@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: #032B43;
+    text-align: center;
+    font-family: Verdana,  sans-serif;
+}
+
+.container{
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.gamecontainer{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.box{
+    height: 80px;
+    width: 80px;
+    font-size: 8vmin;
+    color: #fff;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 0 1rem rgb(34, 34, 34,1);
+    background-color: white;
+    cursor: pointer;
+
+}
+
+#reset{
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color: #3F88C5;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+#reset:hover{
+    background-color: #FFBA08;
+}
+#wbutton{
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color: #3F88C5;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 0 0 0;
+    transition: 0.3s ease;
+}
+#wbutton:hover{
+    background-color: #FFBA08;
+}
+#wintext{
+    font-size: 32px;
+    font-weight: 700;   
+}
+
+h1{
+    color: #FFBA08;
+    font-weight: 700;
+    margin: 40px 0 0 0;
+}
+#drawtext{
+    font-size: 32px;
+    font-weight: 700;
+
+    
+}
+.winmsg{
+    height: auto;
+    margin: 20px 0 20px 0;
+    padding: 20px;
+
+
+}
+.drawmsg{
+    height: auto;
+    margin: 20px 0 20px 0;
+    padding: 20px;
+
+
+}
+#dbutton{
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color: #3F88C5;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 0 0 0;
+    transition: 0.3s ease;
+}
+#dbutton:hover{
+    background-color: #FFBA08;
+}
+.hide{
+    display: none;
+}
